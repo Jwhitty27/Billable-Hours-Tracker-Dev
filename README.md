@@ -1,0 +1,22 @@
+# Billable — personal hours planner
+
+A static, responsive web app with no build step or third-party dependencies.
+
+## Deploy on GitHub Pages
+1. Create a new repository, e.g. `Billable-Hours-Tracker`.
+2. Upload `index.html`, `style.css`, `app.js`, and this README to the root of the main branch.
+3. Open Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save.
+4. Use the Pages URL shown by GitHub. For local testing open index.html or run `python -m http.server 8000` in this directory.
+
+## Behavior
+- Billing years run December 1 through November 30 and are named by their ending year.
+- Example targets are 1,800 and 2,000 hours; change them in Settings for each year.
+- Monday–Friday are working days except manually marked holidays and PTO. Weekend and time-off billing still counts toward targets.
+- Remaining working days include today, if eligible. Required daily pace = max(0, annual goal − total recorded hours) / remaining working days. Monthly additional targets = required daily pace × remaining working days in that month. Zero remaining days with an unmet target is shown as an undefined daily pace.
+- A monthly override replaces (not adds to) daily totals. Clearing it restores the daily totals. For a partial month update the override as more hours are billed.
+- Browser localStorage saves separate years. Backups can be exported/imported in Settings. No server, account login, synchronization, automatic holidays, or client data collection. Different browsers/devices/URLs have separate data. Clearing browser storage may erase data. Import replaces all years after confirmation.
+
+## Files
+- index.html: application structure
+- style.css: responsive interface
+- app.js: calendar, data persistence, calculations and controls
