@@ -1,0 +1,28 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid && request.auth.token.email_verified == true;
+    }
+    function valid(id, d) {
+      return d.year is string && d.year.matches('^[0-9]{4}$') && (
+        (d.kind == 'year' && id == 'y_' + d.year &&
+          d.keys().hasOnly(['kind','year','minimum','bonus']) &&
+          d.minimum is number && d.minimum >= 1 && d.minimum <= 8784 &&
+          d.bonus is number && d.bonus >= d.minimum && d.bonus <= 8784) ||
+        (d.kind == 'day' && d.date is string && d.date.matches('^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$') &&
+          id == 'd_' + d.date && d.keys().hasOnly(['kind','year','date','hours','type','label']) &&
+          (!('hours' in d) || (d.hours is number && d.hours >= 0 && d.hours <= 24)) &&
+          (!('type' in d) || d.type in ['', 'holiday', 'pto']) &&
+          (!('label' in d) || (d.label is string && d.label.size() <= 80))) ||
+        (d.kind == 'month' && d.month is string && d.month.matches('^[0-9]{4}-(0[1-9]|1[0-2])$') &&
+          id == 'm_' + d.month && d.keys().hasOnly(['kind','year','month','hours']) &&
+          d.hours is number && d.hours >= 0 && d.hours <= 744)
+      );
+    }
+    match /users/{uid}/records/{id} {
+      allow read, delete: if owner(uid);
+      allow create, update: if owner(uid) && valid(id, request.resource.data);
+    }
+  }
+}
