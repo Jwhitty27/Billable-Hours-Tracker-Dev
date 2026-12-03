@@ -50,3 +50,6 @@ Collect given and family names on registration and store the combined name in Fi
 
 ## v1.3.5 billing year settings
 Move the year selector into Settings, keep the active date range on the dashboard, and load the selected year's targets before saving. Cancel leaves the active year unchanged.
+
+## v1.3.6 default holidays
+Calendar-year 2027 matches the supplied Boutin Jones holiday schedule, including weekday-only Juneteenth. Other years use inferred recurring rules: nearest weekday for fixed holidays, weekday-only Juneteenth and New Year's Eve, Thanksgiving Thursday/Friday, and observed Christmas plus preceding weekday. Defaults are calculated, not persisted; explicit holiday/PTO/normal-day overrides use existing record schema. Restore default schedule removes the override. Existing entered hours are preserved. No Firestore rules changes.
