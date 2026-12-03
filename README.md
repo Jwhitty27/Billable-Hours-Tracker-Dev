@@ -47,3 +47,6 @@ Use 16px mobile input text to prevent Safari's automatic focus zoom, preserve pi
 
 ## v1.3.4 personalized account names
 Collect given and family names on registration and store the combined name in Firebase Authentication displayName. Existing accounts can set or update their name in Settings. Sign-in remains email/password. No Firestore schema or rules changes.
+
+## v1.3.5 billing year settings
+Move the year selector into Settings, keep the active date range on the dashboard, and load the selected year's targets before saving. Cancel leaves the active year unchanged.
