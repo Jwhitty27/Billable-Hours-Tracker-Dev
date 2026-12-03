@@ -32,3 +32,6 @@ Publish the contents of firestore.rules in the DEV Firebase project's Firestore 
 
 ## v1.2.1 production cloud activation
 Production and DEV now use separate Firebase projects selected by exact GitHub Pages host and repository path. Local previews use DEV only; unknown hosts are blocked. Existing local storage keys are unchanged and legacy records may be imported explicitly without overwriting cloud records. Production project: billable-hours-tracker-a48d4. Publish firestore.rules independently in both projects. Accounts are independent. Release assets and dynamic cloud module are versioned to prevent mixed-cache startup. No Firebase SDK upgrade in this release.
+
+## v1.3.0 interface refresh
+Responsive dashboard with overview, calendar and monthly plan navigation; refreshed goal cards, sign-in, account controls and dialogs. Billing calculations, Firestore rules, project selection and record format remain unchanged.
