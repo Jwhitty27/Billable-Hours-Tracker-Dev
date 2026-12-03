@@ -21,3 +21,43 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
 /* v1.3.9 working-day breakdown */
 .stats .monthly-daily .daily-value{font-variant-numeric:tabular-nums}
+
+/* v1.3.10: device appearance */
+.appearance{border:0;margin:0 0 20px;padding:0 0 14px;border-bottom:1px solid var(--border);min-width:0}
+.appearance legend{font-size:16px;font-weight:700;padding:0;margin-bottom:8px}
+.appearance-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+#fields .appearance-options label{position:relative;display:flex;align-items:center;flex-direction:column;gap:7px;margin:0;padding:8px 3px;cursor:pointer;border-radius:12px;border:1px solid transparent;color:var(--ink);font-size:12px}
+#fields .appearance-options label:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,transparent)}
+#fields .appearance-options input[type=radio]{width:18px;height:18px;min-height:0;padding:0;margin:0;accent-color:var(--accent);order:3}
+.theme-preview{display:flex;flex-direction:column;gap:5px;border-radius:8px;width:100%;max-width:90px;aspect-ratio:4/5;padding:8px;border:1px solid #a6ada9;overflow:hidden}
+.theme-preview i{display:block;border-radius:4px;height:22%;background:#e1e7e3;border:1px solid #d1d8d3}
+.theme-preview i:first-child{height:12%;width:58%;background:#36836a;border:0}
+.light-preview{background:#f3f5f3}.dark-preview{background:#121514}.dark-preview i:not(:first-child){background:#292e2b;border-color:#414843}
+.auto-preview{background:linear-gradient(90deg,#f3f5f3 50%,#121514 50%)}.auto-preview i:not(:first-child){background:linear-gradient(90deg,#e1e7e3 50%,#292e2b 50%);border-color:#8c9690}
+.appearance-note{font-size:12px;margin-top:10px}
+html[data-theme="dark"]{--accent:#85c9ad;--ink:#e9eeeb;--muted:#a9b7af;--border:#343d38;--surface:#1c211e;color:var(--ink);background:#101211}
+html[data-theme="dark"] .goal{background:var(--surface)}
+html[data-theme="dark"] button,html[data-theme="dark"] input,html[data-theme="dark"] select{background:#272e2a;border-color:#414b45;color:var(--ink)}
+html[data-theme="dark"] button:hover:not(:disabled),html[data-theme="dark"] .section-nav a:hover{background:#34443b;color:#b4e4cc}
+html[data-theme="dark"] .primary{background:#377b64;color:#fff;border-color:#377b64}
+html[data-theme="dark"] .primary:hover:not(:disabled){background:#28614e}
+html[data-theme="dark"] .eyebrow,html[data-theme="dark"] .auth-kicker,html[data-theme="dark"] .goal small,html[data-theme="dark"] .section-nav a,html[data-theme="dark"] .day .hours,html[data-theme="dark"] .day.current>span:first-child,html[data-theme="dark"] .daily-value{color:#91cfb5}
+html[data-theme="dark"] .goal:nth-child(2) small,html[data-theme="dark"] .monthly-target:last-child .daily-value{color:#e2c489}
+html[data-theme="dark"] .goal progress,html[data-theme="dark"] progress::-webkit-progress-bar{background:#343d38}
+html[data-theme="dark"] .monthbar,html[data-theme="dark"] th{background:#252d28;color:#d0dfd5}
+html[data-theme="dark"] .stats div{background:#242b27;border-color:var(--border);color:var(--muted)}
+html[data-theme="dark"] .daily-label,html[data-theme="dark"] .week,html[data-theme="dark"] .legend,html[data-theme="dark"] #fields label,html[data-theme="dark"] .auth-panel label,html[data-theme="dark"] .toolbar label{color:var(--muted)}
+html[data-theme="dark"] .monthly-daily,html[data-theme="dark"] th,html[data-theme="dark"] td{border-color:var(--border)}
+html[data-theme="dark"] .day.weekend{background:#191e1b;color:#a0aaa4}
+html[data-theme="dark"] .day.holiday{background:#3d3020;border-color:#806538;color:#f0d6a5}
+html[data-theme="dark"] .day.pto{background:#252e45;border-color:#52648b;color:#d0dcff}
+html[data-theme="dark"] .legend span:first-child{color:#e2c489}
+html[data-theme="dark"] .legend span:nth-child(2){color:#b0c3fa}
+html[data-theme="dark"] tbody tr:nth-child(even){background:#222824}
+html[data-theme="dark"] dialog{background:var(--surface);color:var(--ink);box-shadow:0 18px 80px #0008}
+html[data-theme="dark"] dialog::backdrop{background:#0009}
+html[data-theme="dark"] .dev-banner{background:#382a17;border-color:#71522d;color:#f2cd8d}
+html[data-theme="dark"][data-environment="development"] .version{color:#e2c489}
+html[data-theme="dark"] #syncStatus{color:var(--muted)}
+html[data-theme="dark"] #syncStatus[data-state="saved"]{color:#91cfb5}
+html[data-theme="dark"] #syncStatus[data-state="error"],html[data-theme="dark"] .account-actions #signOut{color:#ffaaa7}

@@ -62,3 +62,6 @@ Saving a monthly override clears daily hour values in that month after confirmat
 
 ## v1.3.9 monthly workload correction
 Allocate the remaining annual target across months with remaining working days using full-month weekday capacity excluding holidays (before PTO). Subtract actual logged hours from each active month's allocated gross workload; redistribute surplus from months already above their allocation. Closed or fully unavailable months roll outstanding workload into active months. Monthly daily pace is monthly additional hours divided by remaining workdays (today included). Show full-month available days after holidays/PTO and remaining days. Annual target and annual pace stay unchanged. No stored data or Firestore schema changes.
+
+## v1.3.10 appearance
+Settings offers Light, Dark and Automatic (device system appearance). The choice applies immediately, persists in local browser storage, and is independent of billing data and authentication. Automatic reacts to OS appearance changes. Theme is applied before the stylesheet to minimize flashing. No Firebase changes.
