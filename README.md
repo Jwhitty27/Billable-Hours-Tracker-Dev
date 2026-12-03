@@ -41,3 +41,6 @@ Billable wordmark without punctuation, scales of justice icon, account controls 
 
 ## v1.3.2 mobile numeric entry
 Request the decimal keypad for daily billable hours, monthly totals, and annual minimum and bonus targets; retain existing numeric validation.
+
+## v1.3.3 iPhone app experience
+Use 16px mobile input text to prevent Safari's automatic focus zoom, preserve pinch zoom, respect safe areas, and provide environment-specific standalone web app manifests. Network access remains necessary for initial account loading and cloud sync; no service worker or offline persistence added.
