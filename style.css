@@ -13,3 +13,5 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   #fields input,#fields select,.auth-panel input{scroll-margin-block:16px}
 }
 @media(display-mode:standalone){body{min-height:100dvh}main{padding-bottom:max(28px,calc(env(safe-area-inset-bottom) + 12px))}}
+
+.name-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.name-fields input{min-width:0;width:100%}.overview-head>div:first-child{min-width:0;overflow-wrap:anywhere}#profileStatus{font-size:13px;color:var(--muted)}@media(max-width:360px){.name-fields{grid-template-columns:1fr}}

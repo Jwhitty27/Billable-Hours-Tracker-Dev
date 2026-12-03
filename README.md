@@ -44,3 +44,6 @@ Request the decimal keypad for daily billable hours, monthly totals, and annual 
 
 ## v1.3.3 iPhone app experience
 Use 16px mobile input text to prevent Safari's automatic focus zoom, preserve pinch zoom, respect safe areas, and provide environment-specific standalone web app manifests. Network access remains necessary for initial account loading and cloud sync; no service worker or offline persistence added.
+
+## v1.3.4 personalized account names
+Collect given and family names on registration and store the combined name in Firebase Authentication displayName. Existing accounts can set or update their name in Settings. Sign-in remains email/password. No Firestore schema or rules changes.
