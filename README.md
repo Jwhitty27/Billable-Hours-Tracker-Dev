@@ -53,3 +53,6 @@ Move the year selector into Settings, keep the active date range on the dashboar
 
 ## v1.3.6 default holidays
 Calendar-year 2027 matches the supplied Boutin Jones holiday schedule, including weekday-only Juneteenth. Other years use inferred recurring rules: nearest weekday for fixed holidays, weekday-only Juneteenth and New Year's Eve, Thanksgiving Thursday/Friday, and observed Christmas plus preceding weekday. Defaults are calculated, not persisted; explicit holiday/PTO/normal-day overrides use existing record schema. Restore default schedule removes the override. Existing entered hours are preserved. No Firestore rules changes.
+
+## v1.3.7 monthly required daily pace
+Each monthly minimum and bonus target card shows additional hours and required hours per remaining workday. Daily pace uses the unrounded proportional monthly allocation and excludes holidays, PTO and weekends. Months without remaining workdays display a dash.
