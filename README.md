@@ -35,3 +35,6 @@ Production and DEV now use separate Firebase projects selected by exact GitHub P
 
 ## v1.3.0 interface refresh
 Responsive dashboard with overview, calendar and monthly plan navigation; refreshed goal cards, sign-in, account controls and dialogs. Billing calculations, Firestore rules, project selection and record format remain unchanged.
+
+## v1.3.1 layout refinements
+Billable wordmark without punctuation, scales of justice icon, account controls inside Settings, top-level sync status, and compact five-column monthly plan. Authentication, data and calculations unchanged.

@@ -19,7 +19,7 @@ const config=env==='production'?productionConfig:developmentConfig;
 const envLabel=env==='production'?'production':'DEV';
 const app=initializeApp(config),auth=getAuth(app),store=getFirestore(app);
 let user=null,unsub=null,epoch=0,loaded=false,pending=0,importing=false,signup=false,last=empty(),cache=false,hasPending=false,listenFailed=false;
-const status=s=>$('syncStatus').textContent=s;
+const status=s=>{$('syncStatus').textContent=s;$('syncStatus').dataset.state=s==='All changes saved'?'saved':/error|failed/i.test(s)?'error':'pending'};
 const msg=s=>$('authMessage').textContent=s;
 const ready=()=>!!user?.emailVerified&&loaded&&!listenFailed&&!importing;
 const records=uid=>collection(store,'users',uid,'records');
