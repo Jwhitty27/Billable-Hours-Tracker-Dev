@@ -38,3 +38,6 @@ Responsive dashboard with overview, calendar and monthly plan navigation; refres
 
 ## v1.3.1 layout refinements
 Billable wordmark without punctuation, scales of justice icon, account controls inside Settings, top-level sync status, and compact five-column monthly plan. Authentication, data and calculations unchanged.
+
+## v1.3.2 mobile numeric entry
+Request the decimal keypad for daily billable hours, monthly totals, and annual minimum and bonus targets; retain existing numeric validation.
