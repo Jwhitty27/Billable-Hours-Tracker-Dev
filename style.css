@@ -18,3 +18,6 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
 /* v1.3.7 monthly target split */
 .monthly-daily{display:block;border-top:1px solid #dce5df;margin-top:10px;padding-top:9px}.daily-label{display:block;font-size:11px;color:#50655b}.daily-value{display:block;color:#245f50;font-size:18px;font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}.monthly-target:last-child .daily-value{color:#826a3d}@media(max-width:700px){.daily-value{font-size:17px}.monthly-daily{margin-top:8px;padding-top:7px}}
+
+/* v1.3.9 working-day breakdown */
+.stats .monthly-daily .daily-value{font-variant-numeric:tabular-nums}

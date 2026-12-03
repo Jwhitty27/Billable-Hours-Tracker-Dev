@@ -59,3 +59,6 @@ Each monthly minimum and bonus target card shows additional hours and required h
 
 ## v1.3.8 monthly total editing
 Saving a monthly override clears daily hour values in that month after confirmation, preserving day types and labels. Clear removes only the monthly override and resumes daily totals. Daily hour entry is disabled while an override is active; holiday/PTO editing remains available. Existing overrides are not silently migrated. Clearing an override does not recover previously deleted hours.
+
+## v1.3.9 monthly workload correction
+Allocate the remaining annual target across months with remaining working days using full-month weekday capacity excluding holidays (before PTO). Subtract actual logged hours from each active month's allocated gross workload; redistribute surplus from months already above their allocation. Closed or fully unavailable months roll outstanding workload into active months. Monthly daily pace is monthly additional hours divided by remaining workdays (today included). Show full-month available days after holidays/PTO and remaining days. Annual target and annual pace stay unchanged. No stored data or Firestore schema changes.
