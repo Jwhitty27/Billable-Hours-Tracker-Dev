@@ -56,3 +56,6 @@ Calendar-year 2027 matches the supplied Boutin Jones holiday schedule, including
 
 ## v1.3.7 monthly required daily pace
 Each monthly minimum and bonus target card shows additional hours and required hours per remaining workday. Daily pace uses the unrounded proportional monthly allocation and excludes holidays, PTO and weekends. Months without remaining workdays display a dash.
+
+## v1.3.8 monthly total editing
+Saving a monthly override clears daily hour values in that month after confirmation, preserving day types and labels. Clear removes only the monthly override and resumes daily totals. Daily hour entry is disabled while an override is active; holiday/PTO editing remains available. Existing overrides are not silently migrated. Clearing an override does not recover previously deleted hours.
