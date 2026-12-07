@@ -71,3 +71,6 @@ Personalized local-time greeting (morning before noon, afternoon until 6 pm, eve
 
 ## v1.3.12 section indicator
 Select the section occupying the largest visible area of the scroll viewport, with animation-frame updates during scrolling and final checks after snapping or resizing. Avoid relying on exact top-edge alignment.
+
+## v1.3.13 current-month overview
+Add a compact progress card below annual targets showing the actual current calendar month's billed hours (monthly override, if present, otherwise daily sum). It reads the correct billing-year record independently of calendar browsing and refreshes on renders, focus, visibility changes and a one-minute timer. No schema or billing formula changes.
