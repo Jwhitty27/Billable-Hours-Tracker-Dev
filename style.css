@@ -136,3 +136,13 @@ html,body{background-color:var(--page-bg)}
  #syncStatus{line-height:14px}
 }
 @media(max-width:360px){.app-header .brand small{font-size:9px;letter-spacing:0}.app-header .brand{gap:6px}}
+
+/* v1.3.15: installed iOS app only — keep content below native status-bar effects.
+   The extra 16px is an experimental buffer; normal Safari retains existing layout. */
+html[data-ios-standalone]{background:var(--page-bg)}
+html[data-ios-standalone] body{background:var(--page-bg)}
+html[data-ios-standalone] main,
+html[data-ios-standalone] main:has(#planner:not([hidden])){padding-top:calc(max(6px,env(safe-area-inset-top,0px)) + 16px);background:var(--page-bg)}
+html[data-ios-standalone] .app-header,
+html[data-ios-standalone] .section-nav{position:relative;isolation:isolate;background:var(--page-bg);-webkit-backdrop-filter:none;backdrop-filter:none;filter:none}
+html[data-ios-standalone] .section-pager{overscroll-behavior-y:none}

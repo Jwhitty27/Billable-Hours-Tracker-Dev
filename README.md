@@ -77,3 +77,6 @@ Add a compact progress card below annual targets showing the actual current cale
 
 ## v1.3.14 header clarity
 Use explicit opaque theme-aware backgrounds, native text at integer font sizes and line heights, a slightly larger high-contrast subtitle, and a vector brand mark without filtering. Retain safe-area spacing and section snapping. Physical iPhone rendering requires verification; browser/OS status bar effects are not controlled by app CSS.
+
+## v1.3.15 installed iOS header experiment
+Detect iOS/iPadOS standalone display mode (including navigator.standalone fallback) before paint. Only installed Apple web apps receive a 16 CSS pixel buffer beyond existing safe-area padding, opaque background, isolated header/navigation and contained overscroll. Normal Safari tabs retain the existing layout. Native status-bar blur is controlled by iOS and this is a mitigation experiment, not a guaranteed fix; confirm on a physical device. No change to manifest identity, authentication or billing records.
