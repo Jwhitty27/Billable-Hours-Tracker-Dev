@@ -61,3 +61,51 @@ html[data-theme="dark"][data-environment="development"] .version{color:#e2c489}
 html[data-theme="dark"] #syncStatus{color:var(--muted)}
 html[data-theme="dark"] #syncStatus[data-state="saved"]{color:#91cfb5}
 html[data-theme="dark"] #syncStatus[data-state="error"],html[data-theme="dark"] .account-actions #signOut{color:#ffaaa7}
+
+/* v1.3.11 app-style dashboard paging */
+body:has(#planner:not([hidden])){overflow:hidden}
+main:has(#planner:not([hidden])){height:100dvh;display:flex;flex-direction:column;min-height:0;padding-bottom:max(6px,env(safe-area-inset-bottom));overflow:hidden}
+main:has(#planner:not([hidden]))>.app-header,main:has(#planner:not([hidden]))>.dev-banner,main:has(#planner:not([hidden]))>footer{flex:none}
+#planner:not([hidden]){display:flex;flex-direction:column;flex:1;min-height:0}
+.section-nav{flex:none;margin-bottom:8px}
+.section-nav a[aria-current="location"]{color:var(--accent);border-bottom:2px solid var(--accent);background:color-mix(in srgb,var(--accent) 8%,transparent)}
+.section-pager{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:thin;overscroll-behavior-y:contain;scroll-padding:0}
+.snap-page{min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;padding:4px 2px 10px;box-sizing:border-box}
+.snap-page>.panel{margin-bottom:0}
+main:has(#planner:not([hidden]))>footer{padding:3px 0 0;font-size:10px;line-height:1.25}
+main:has(#planner:not([hidden]))>footer #storageNote{display:none}
+main:has(#planner:not([hidden]))>footer .version{display:inline;margin:0;font-size:10px}
+@media(max-width:700px){
+ main:has(#planner:not([hidden])){padding-top:max(6px,env(safe-area-inset-top))}
+ main:has(#planner:not([hidden]))>.dev-banner{padding:5px 8px;margin-bottom:5px;gap:5px;font-size:10px}
+ main:has(#planner:not([hidden]))>.app-header{padding:3px 0 6px;margin-bottom:4px}
+ .section-nav{margin-bottom:4px;gap:2px;justify-content:space-between}
+ .section-nav a{padding:7px 8px;font-size:12px;flex:1;text-align:center}
+ .snap-page{padding:2px 0 6px}
+ #overview .overview-head{margin-bottom:12px}
+ #calendar-section .calendar-panel{padding:8px;display:flex;flex-direction:column;min-height:calc(100% - 8px)}
+ #calendar-section .section-heading{margin-bottom:5px}
+ #calendar-section .section-heading .eyebrow,#calendar-section .section-heading p{display:none}
+ #calendar-section .section-heading h2{font-size:17px;margin:0}
+ #calendar-section .monthbar{padding:3px;gap:3px}
+ #calendar-section .monthbar button{min-height:32px}
+ #calendar-section .stats{margin:6px 0;gap:4px}
+ #calendar-section .stats div{padding:5px 7px;font-size:10px;line-height:1.2}
+ #calendar-section .stats b{font-size:16px;margin-top:2px}
+ #calendar-section .monthly-daily{margin-top:3px;padding-top:3px}
+ #calendar-section .daily-label{font-size:10px}
+ #calendar-section .daily-value{font-size:14px;margin-top:1px}
+ #calendar-section .legend{margin-bottom:4px;font-size:10px;gap:9px}
+ #calendar-section .week{margin-bottom:3px;font-size:10px}
+ #calendar-section .calendar{grid-auto-rows:minmax(44px,1fr);flex:1;gap:3px}
+ #calendar-section .day{min-height:44px;padding:3px;gap:1px;font-size:11px}
+ #calendar-section .day .tag{font-size:9px}
+ #calendar-section .day .hours{font-size:10px}
+ #calendar-section .monthfooter{margin-top:6px;gap:4px}
+ #calendar-section .monthfooter button{min-height:34px;padding:5px 7px;font-size:11px}
+ #calendar-section #mode{font-size:10px;line-height:1.2}
+ #plan-section>.panel{padding:12px 8px}
+ #plan-section .tablewrap{margin-top:8px}
+}
+@media(max-width:700px) and (max-height:740px){#calendar-section .section-heading h2{font-size:15px}#calendar-section .day{min-height:40px}#calendar-section .calendar{grid-auto-rows:minmax(40px,1fr)}}
+@media(prefers-reduced-motion:reduce){.section-pager{scroll-behavior:auto}}

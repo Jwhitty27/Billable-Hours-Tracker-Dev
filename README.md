@@ -65,3 +65,6 @@ Allocate the remaining annual target across months with remaining working days u
 
 ## v1.3.10 appearance
 Settings offers Light, Dark and Automatic (device system appearance). The choice applies immediately, persists in local browser storage, and is independent of billing data and authentication. Automatic reacts to OS appearance changes. Theme is applied before the stylesheet to minimize flashing. No Firebase changes.
+
+## v1.3.11 dashboard navigation
+Personalized local-time greeting (morning before noon, afternoon until 6 pm, evening thereafter), three-option daily Day Type menu, and vertical snap navigation with persistent header/tabs and a compact mobile calendar. Oversized sections remain scrollable. Default holidays remain calculated; bulk Manage days off can restore the default schedule. No billing formula or Firebase rule changes.
