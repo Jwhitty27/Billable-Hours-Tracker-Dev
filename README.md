@@ -74,3 +74,6 @@ Select the section occupying the largest visible area of the scroll viewport, wi
 
 ## v1.3.13 current-month overview
 Add a compact progress card below annual targets showing the actual current calendar month's billed hours (monthly override, if present, otherwise daily sum). It reads the correct billing-year record independently of calendar browsing and refreshes on renders, focus, visibility changes and a one-minute timer. No schema or billing formula changes.
+
+## v1.3.14 header clarity
+Use explicit opaque theme-aware backgrounds, native text at integer font sizes and line heights, a slightly larger high-contrast subtitle, and a vector brand mark without filtering. Retain safe-area spacing and section snapping. Physical iPhone rendering requires verification; browser/OS status bar effects are not controlled by app CSS.
