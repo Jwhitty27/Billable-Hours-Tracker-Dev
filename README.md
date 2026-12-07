@@ -68,3 +68,6 @@ Settings offers Light, Dark and Automatic (device system appearance). The choice
 
 ## v1.3.11 dashboard navigation
 Personalized local-time greeting (morning before noon, afternoon until 6 pm, evening thereafter), three-option daily Day Type menu, and vertical snap navigation with persistent header/tabs and a compact mobile calendar. Oversized sections remain scrollable. Default holidays remain calculated; bulk Manage days off can restore the default schedule. No billing formula or Firebase rule changes.
+
+## v1.3.12 section indicator
+Select the section occupying the largest visible area of the scroll viewport, with animation-frame updates during scrolling and final checks after snapping or resizing. Avoid relying on exact top-edge alignment.
